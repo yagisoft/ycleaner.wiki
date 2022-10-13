@@ -6,7 +6,7 @@ If you want to learn how and by which methods YCleaner cleans your computer, you
 
 First of all, YCleaner is a simple but effective program coded by 1 person in a few weeks. Now that we've told you this, let's find out how it cleans your computer:
 
-First of all, when you press the Scan section, it scans the unnecessary files on your computer. It starts from known places (temp files, prefetch, etc.) and then scans for Windows junk files (files from previous updates, log files, etc.). Then it will show you these files in the list. If you have the PRO version of YCleaner, this scan also adds unnecessary DNS information, old IP information, cookies, disk damage, defragmentation.
+When you press the Scan section, it scans the unnecessary files on your computer. It starts from known places (temp files, prefetch, etc.) and then scans for Windows junk files (files from previous updates, log files, etc.). Then it will show you these files in the list. If you have the PRO version of YCleaner, this scan also adds unnecessary DNS information, old IP information, cookies, disk damage, defragmentation.
 
 Then, when you press the clean button, all the junk files in the list are cleaned quickly and effectively. Since none of the files contain your personal data or data that you would like to keep, we will not throw them in the recycle bin and cause you extra burden. We delete these files directly.
 
